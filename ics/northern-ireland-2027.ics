@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TimeOffKit//timeoffkit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northern Ireland Public Holidays 2027
+BEGIN:VEVENT
+UID:timeoffkit-2027-01-01-2027-01-01-new-year-s-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-03-17-2027-03-17-st-patrick-s-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:St Patrick's Day
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-03-26-2027-03-26-good-friday@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-03-29-2027-03-29-easter-monday@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-05-03-2027-05-03-early-may-bank-holiday@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Early May bank holiday
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-05-31-2027-05-31-spring-bank-holiday@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Spring bank holiday
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-07-12-2027-07-12-battle-of-the-boyne-orangemen-s-@timeo
+ ffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Battle of the Boyne (Orangemen’s Day)
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-08-30-2027-08-30-summer-bank-holiday@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Summer bank holiday
+DESCRIPTION:Northern Ireland public holiday. Source: https://timeoffkit.com
+ /public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-12-27-2027-12-27-christmas-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day
+DESCRIPTION:Northern Ireland public holiday (Substitute day). Source: https
+ ://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-12-28-2027-12-28-boxing-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Boxing Day
+DESCRIPTION:Northern Ireland public holiday (Substitute day). Source: https
+ ://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+END:VCALENDAR

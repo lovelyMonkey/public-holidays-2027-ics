@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TimeOffKit//timeoffkit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United States (Federal) Public Holidays 2027
+BEGIN:VEVENT
+UID:timeoffkit-2027-01-01-2027-01-01-new-year-s-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-01-18-2027-01-18-martin-luther-king-jr-day@timeoffkit.c
+ om
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-02-15-2027-02-15-washington-s-birthday-presidents@timeo
+ ffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Washington's Birthday (Presidents' Day)
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-05-31-2027-05-31-memorial-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-06-18-2027-06-18-juneteenth-national-independence@timeo
+ ffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Juneteenth National Independence Day
+DESCRIPTION:United States (Federal) public holiday (Observed (Sat 19 Jun)).
+  Source: https://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-07-05-2027-07-05-independence-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+DESCRIPTION:United States (Federal) public holiday (Observed (Sun 4 Jul)). 
+ Source: https://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-09-06-2027-09-06-labor-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-10-11-2027-10-11-columbus-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Columbus Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-11-11-2027-11-11-veterans-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-11-25-2027-11-25-thanksgiving-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+DESCRIPTION:United States (Federal) public holiday. Source: https://timeoff
+ kit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-12-24-2027-12-24-christmas-day@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Day
+DESCRIPTION:United States (Federal) public holiday (Observed (Sat 25 Dec)).
+  Source: https://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:timeoffkit-2027-12-31-2027-12-31-new-year-s-day-2028@timeoffkit.com
+DTSTAMP:20261224T090706Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+DESCRIPTION:United States (Federal) public holiday (Observed (Sat 1 Jan 202
+ 8)). Source: https://timeoffkit.com/public-holidays-2027/
+END:VEVENT
+END:VCALENDAR

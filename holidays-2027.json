@@ -1,0 +1,213 @@
+{
+  "year": 2027,
+  "source": "https://timeoffkit.com/public-holidays-2027/",
+  "regions": {
+    "ew": {
+      "code": "ew",
+      "label": "England & Wales",
+      "shortLabel": "Eng & Wales (8)",
+      "country": "UK",
+      "count2027": 8,
+      "description": "Official 2027 GOV.UK bank holidays for England and Wales (8 days).",
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Spring bank holiday"
+        },
+        {
+          "date": "2027-08-30",
+          "name": "Summer bank holiday"
+        },
+        {
+          "date": "2027-12-27",
+          "name": "Christmas Day",
+          "note": "Substitute day"
+        },
+        {
+          "date": "2027-12-28",
+          "name": "Boxing Day",
+          "note": "Substitute day"
+        }
+      ]
+    },
+    "scotland": {
+      "code": "scotland",
+      "label": "Scotland",
+      "shortLabel": "Scotland (9)",
+      "country": "UK",
+      "count2027": 9,
+      "description": "Official 2027 GOV.UK bank holidays for Scotland (9 days).",
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "2nd January",
+          "note": "Substitute day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Spring bank holiday"
+        },
+        {
+          "date": "2027-08-02",
+          "name": "Summer bank holiday"
+        },
+        {
+          "date": "2027-11-30",
+          "name": "St Andrew's Day"
+        },
+        {
+          "date": "2027-12-27",
+          "name": "Christmas Day",
+          "note": "Substitute day"
+        },
+        {
+          "date": "2027-12-28",
+          "name": "Boxing Day",
+          "note": "Substitute day"
+        }
+      ]
+    },
+    "ni": {
+      "code": "ni",
+      "label": "Northern Ireland",
+      "shortLabel": "NI (10)",
+      "country": "UK",
+      "count2027": 10,
+      "description": "Official 2027 GOV.UK bank holidays for Northern Ireland (10 days).",
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-03-17",
+          "name": "St Patrick's Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Spring bank holiday"
+        },
+        {
+          "date": "2027-07-12",
+          "name": "Battle of the Boyne (Orangemen’s Day)"
+        },
+        {
+          "date": "2027-08-30",
+          "name": "Summer bank holiday"
+        },
+        {
+          "date": "2027-12-27",
+          "name": "Christmas Day",
+          "note": "Substitute day"
+        },
+        {
+          "date": "2027-12-28",
+          "name": "Boxing Day",
+          "note": "Substitute day"
+        }
+      ]
+    },
+    "us": {
+      "code": "us",
+      "label": "United States (Federal)",
+      "shortLabel": "US Federal (12 obs.)",
+      "country": "US",
+      "count2027": 12,
+      "description": "Official 2027 US OPM federal holidays: 11 federal holidays plus New Year’s Day 2028 observed on Friday, 31 Dec 2027 (12 observed dates in calendar year 2027).",
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Washington's Birthday (Presidents' Day)"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Juneteenth National Independence Day",
+          "note": "Observed (Sat 19 Jun)"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Independence Day",
+          "note": "Observed (Sun 4 Jul)"
+        },
+        {
+          "date": "2027-09-06",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2027-10-11",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2027-11-25",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Day",
+          "note": "Observed (Sat 25 Dec)"
+        },
+        {
+          "date": "2027-12-31",
+          "name": "New Year's Day 2028",
+          "note": "Observed (Sat 1 Jan 2028)"
+        }
+      ]
+    }
+  }
+}
